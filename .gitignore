@@ -12,3 +12,5 @@ pnpm-debug.log*
 *.tsbuildinfo
 .next-dev.*.log
 start-test.*
+
+.vercel
