@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Meat lunch thumbnail">
+  <rect width="320" height="200" fill="#ffe1d8"/>
+  <path fill="#ffd16b" d="M0 130h320v70H0z"/>
+  <rect x="48" y="46" width="224" height="108" rx="16" fill="#fffaf0" stroke="#2f2933" stroke-width="7"/>
+  <rect x="82" y="76" width="68" height="44" rx="10" fill="#d65f53" stroke="#2f2933" stroke-width="6"/>
+  <rect x="166" y="72" width="72" height="50" rx="10" fill="#ff8f7d" stroke="#2f2933" stroke-width="6"/>
+  <path fill="#98ddc8" d="M74 126h170v12H74z"/>
+  <path fill="#2f2933" d="M92 94h38v7H92zm90-2h40v7h-40z"/>
+</svg>

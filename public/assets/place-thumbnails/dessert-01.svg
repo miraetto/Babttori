@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Dessert thumbnail">
+  <rect width="320" height="200" fill="#ffe0ee"/>
+  <path fill="#d9f5ea" d="M0 134h320v66H0z"/>
+  <rect x="54" y="60" width="212" height="84" rx="14" fill="#fffaf0" stroke="#2f2933" stroke-width="7"/>
+  <rect x="88" y="86" width="54" height="34" rx="8" fill="#ffd16b" stroke="#2f2933" stroke-width="6"/>
+  <rect x="176" y="78" width="56" height="42" rx="8" fill="#ff8f7d" stroke="#2f2933" stroke-width="6"/>
+  <path fill="#8d76d6" d="M92 76h46v12H92zm90-10h44v14h-44z"/>
+  <path fill="#2f2933" d="M82 144h154v9H82z"/>
+</svg>

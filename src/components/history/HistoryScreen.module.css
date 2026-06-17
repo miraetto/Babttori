@@ -1,0 +1,183 @@
+.screen {
+  display: grid;
+  gap: 14px;
+}
+
+.intro {
+  display: grid;
+  gap: 8px;
+}
+
+.intro h1 {
+  margin: 0;
+  font-size: 1.65rem;
+}
+
+.intro p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+  font-weight: 700;
+  line-height: 1.55;
+}
+
+.week {
+  display: grid;
+  gap: 12px;
+}
+
+.day {
+  display: grid;
+  gap: 12px;
+  padding: 14px;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(255, 250, 240, 0.9);
+  box-shadow: 4px 4px 0 var(--line);
+}
+
+.dayHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.date {
+  display: grid;
+  gap: 2px;
+}
+
+.weekday {
+  font-size: 0.94rem;
+  font-weight: 950;
+}
+
+.dateText {
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.today {
+  padding: 5px 7px;
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  background: var(--yellow);
+  font-size: 0.74rem;
+  font-weight: 950;
+}
+
+.columns {
+  display: grid;
+  gap: 10px;
+}
+
+.slot {
+  display: grid;
+  gap: 8px;
+  padding: 10px;
+  border: 2px solid var(--line);
+  border-radius: 7px;
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.slotTitle {
+  color: var(--muted);
+  font-size: 0.76rem;
+  font-weight: 950;
+}
+
+.mainText {
+  margin: 0;
+  font-weight: 950;
+  line-height: 1.4;
+}
+
+.subText {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.84rem;
+  font-weight: 800;
+  line-height: 1.45;
+}
+
+.tagRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.tag {
+  padding: 3px 6px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--mint);
+  font-size: 0.72rem;
+  font-weight: 900;
+}
+
+.quickActions {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.form {
+  display: grid;
+  gap: 10px;
+}
+
+.field {
+  display: grid;
+  gap: 5px;
+}
+
+.field span {
+  color: var(--muted);
+  font-size: 0.76rem;
+  font-weight: 950;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  border: 2px solid var(--line);
+  border-radius: 7px;
+  background: var(--cream);
+  color: var(--foreground);
+  font-weight: 800;
+  outline: none;
+}
+
+.input {
+  min-height: 42px;
+  padding: 9px 10px;
+}
+
+.textarea {
+  min-height: 74px;
+  padding: 9px 10px;
+  resize: vertical;
+}
+
+.formActions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.empty {
+  color: var(--muted);
+  font-weight: 800;
+}
+
+@media (min-width: 520px) {
+  .columns {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .quickActions {
+    grid-template-columns: 1fr 1fr;
+  }
+}

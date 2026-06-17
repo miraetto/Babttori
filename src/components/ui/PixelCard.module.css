@@ -1,0 +1,15 @@
+.card {
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(255, 250, 240, 0.94);
+  box-shadow: 4px 4px 0 var(--line);
+}
+
+.padded {
+  padding: 16px;
+}
+
+.soft {
+  background: rgba(255, 250, 240, 0.76);
+  box-shadow: 3px 3px 0 rgba(48, 39, 51, 0.18);
+}

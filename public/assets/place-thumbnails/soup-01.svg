@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Soup bowl thumbnail">
+  <rect width="320" height="200" fill="#ffd7c9"/>
+  <path fill="#ffeebc" d="M0 126h320v74H0z"/>
+  <rect x="58" y="48" width="204" height="92" rx="18" fill="#fffaf0" stroke="#2f2933" stroke-width="7"/>
+  <path fill="#f36f63" d="M84 82h152v34H84z"/>
+  <path fill="#ffd16b" d="M100 90h28v18h-28zm48 0h34v18h-34zm54 0h24v18h-24z"/>
+  <path fill="#2f2933" d="M74 140h172v10H74zm32-72h108v8H106z"/>
+  <path fill="#8d76d6" d="M58 36h204v14H58z"/>
+</svg>

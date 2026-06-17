@@ -1,0 +1,60 @@
+.base {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: 3px 3px 0 var(--line);
+  font-weight: 800;
+  line-height: 1.1;
+  text-align: center;
+  cursor: pointer;
+  transition:
+    transform 120ms ease,
+    box-shadow 120ms ease,
+    filter 120ms ease;
+}
+
+.base:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--line);
+}
+
+.base:disabled {
+  cursor: not-allowed;
+  opacity: 0.52;
+  filter: grayscale(0.2);
+}
+
+.primary {
+  background: var(--coral);
+  color: #fffaf0;
+}
+
+.secondary {
+  background: var(--mint);
+  color: var(--foreground);
+}
+
+.quiet {
+  background: var(--cream);
+  color: var(--foreground);
+}
+
+.dark {
+  background: var(--foreground);
+  color: var(--cream);
+}
+
+.full {
+  width: 100%;
+}
+
+.small {
+  min-height: 36px;
+  padding: 8px 11px;
+  font-size: 0.88rem;
+}

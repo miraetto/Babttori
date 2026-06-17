@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Fresh bowl thumbnail">
+  <rect width="320" height="200" fill="#d9f5ea"/>
+  <path fill="#fff1b8" d="M0 126h320v74H0z"/>
+  <rect x="50" y="48" width="220" height="104" rx="18" fill="#fffaf0" stroke="#2f2933" stroke-width="7"/>
+  <circle cx="104" cy="92" r="22" fill="#98ddc8" stroke="#2f2933" stroke-width="5"/>
+  <circle cx="156" cy="92" r="22" fill="#ffd16b" stroke="#2f2933" stroke-width="5"/>
+  <circle cx="208" cy="92" r="22" fill="#ff8f7d" stroke="#2f2933" stroke-width="5"/>
+  <path fill="#2f2933" d="M82 130h156v9H82z"/>
+</svg>

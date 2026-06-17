@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Rice menu thumbnail">
+  <rect width="320" height="200" fill="#d9f5ea"/>
+  <path fill="#fff1b8" d="M0 128h320v72H0z"/>
+  <rect x="44" y="44" width="232" height="112" rx="16" fill="#fffaf0" stroke="#2f2933" stroke-width="7"/>
+  <path fill="#2f2933" d="M64 124h192v9H64z"/>
+  <circle cx="112" cy="90" r="30" fill="#fff7df" stroke="#2f2933" stroke-width="6"/>
+  <path fill="#ff8f7d" d="M98 82h28v18H98z"/>
+  <rect x="160" y="68" width="72" height="42" rx="7" fill="#f4cf78" stroke="#2f2933" stroke-width="6"/>
+  <path fill="#2f2933" d="M174 82h44v8h-44z"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Korean lunch table thumbnail">
+  <rect width="320" height="200" fill="#ffe7a8"/>
+  <path fill="#ffd16b" d="M0 142h320v58H0z"/>
+  <path fill="#fff7df" d="M36 42h248v98H36z"/>
+  <path fill="#2f2933" d="M36 42h248v8H36zm0 90h248v8H36z"/>
+  <circle cx="116" cy="94" r="36" fill="#fffaf0" stroke="#2f2933" stroke-width="6"/>
+  <circle cx="116" cy="94" r="20" fill="#f4cf78"/>
+  <rect x="172" y="66" width="64" height="52" rx="8" fill="#ff8f7d" stroke="#2f2933" stroke-width="6"/>
+  <path fill="#2f2933" d="M188 84h32v8h-32zm-98 54h148v10H90z"/>
+  <rect x="54" y="112" width="42" height="22" rx="5" fill="#98ddc8" stroke="#2f2933" stroke-width="5"/>
+</svg>

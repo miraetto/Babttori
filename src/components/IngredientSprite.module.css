@@ -1,0 +1,137 @@
+.sprite {
+  --sprite-size: 36px;
+  --sprite-width: var(--sprite-size);
+  position: relative;
+  display: inline-grid;
+  width: var(--sprite-width);
+  height: var(--sprite-size);
+  place-items: center;
+  flex: 0 0 auto;
+  border: 2px solid var(--line);
+  border-radius: 8px;
+  background: var(--cream);
+  box-shadow: 2px 2px 0 var(--line);
+}
+
+.sprite::after {
+  position: absolute;
+  content: "";
+  pointer-events: none;
+}
+
+.core {
+  display: block;
+  z-index: 1;
+  width: 58%;
+  height: 58%;
+  border: 2px solid var(--line);
+  background: var(--sprite-fill);
+}
+
+.label {
+  position: absolute;
+  right: 2px;
+  bottom: 2px;
+  z-index: 3;
+  box-sizing: border-box;
+  max-width: calc(var(--sprite-size) - 4px);
+  overflow: hidden;
+  padding: 1px 2px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--cream);
+  font-size: 0.5rem;
+  font-weight: 900;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.rice {
+  --sprite-fill: #fff1c7;
+}
+
+.rice .core {
+  border-radius: 50% 50% 45% 45%;
+}
+
+.noodle {
+  --sprite-fill: #ffd66b;
+}
+
+.noodle .core {
+  height: 44%;
+  border-radius: 3px;
+}
+
+.noodle::after {
+  width: 46%;
+  height: 2px;
+  background: var(--line);
+  box-shadow:
+    0 6px 0 var(--line),
+    0 12px 0 var(--line);
+}
+
+.meat {
+  --sprite-fill: #ff9a7c;
+}
+
+.meat .core {
+  border-radius: 8px 4px 8px 4px;
+  transform: rotate(-10deg);
+}
+
+.veggie {
+  --sprite-fill: #86d7bf;
+}
+
+.veggie .core {
+  width: 50%;
+  height: 64%;
+  border-radius: 50% 50% 8px 8px;
+}
+
+.soup {
+  --sprite-fill: #8fc7ff;
+}
+
+.soup .core {
+  height: 46%;
+  border-radius: 4px 4px 12px 12px;
+}
+
+.spicy {
+  --sprite-fill: #ff6b5b;
+}
+
+.spicy .core {
+  border-radius: 50% 50% 50% 6px;
+  transform: rotate(-25deg);
+}
+
+.dessert {
+  --sprite-fill: #f7a1cd;
+}
+
+.dessert .core {
+  border-radius: 50%;
+}
+
+.caffeine {
+  --sprite-fill: #b48a6f;
+}
+
+.caffeine .core {
+  height: 50%;
+  border-radius: 4px 4px 8px 8px;
+}
+
+.coin {
+  --sprite-fill: #ffd66b;
+}
+
+.coin .core {
+  width: 50%;
+  height: 50%;
+  border-radius: 50%;
+}

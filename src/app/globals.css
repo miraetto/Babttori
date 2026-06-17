@@ -1,0 +1,77 @@
+:root {
+  --background: #fff6df;
+  --background-deep: #f3d59c;
+  --foreground: #302733;
+  --muted: #7d6f75;
+  --line: #302733;
+  --cream: #fffaf0;
+  --coral: #ff806d;
+  --coral-deep: #e5564c;
+  --mint: #86d7bf;
+  --mint-deep: #3d9d8f;
+  --yellow: #ffd66b;
+  --violet: #8d76d6;
+  --blue: #6da7f2;
+  --shadow: rgba(48, 39, 51, 0.22);
+  --radius: 8px;
+  --page-max: 520px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: var(--background);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: var(--foreground);
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.38) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.38) 1px, transparent 1px),
+    radial-gradient(circle at 30% 0%, #ffe4b7 0, transparent 30%),
+    linear-gradient(180deg, #fff6df 0%, #f7dfaa 100%);
+  background-size: 16px 16px, 16px 16px, 100% 100%, 100% 100%;
+  font-family:
+    "Apple SD Gothic Neo",
+    "Malgun Gothic",
+    "Segoe UI",
+    sans-serif;
+  letter-spacing: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  color: inherit;
+}
+
+::selection {
+  color: var(--foreground);
+  background: var(--yellow);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

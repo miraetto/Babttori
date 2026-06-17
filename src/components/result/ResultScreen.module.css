@@ -1,0 +1,356 @@
+.screen {
+  display: grid;
+  gap: 14px;
+}
+
+.hero {
+  display: grid;
+  gap: 13px;
+  padding: 18px;
+  border: 3px solid var(--line);
+  border-radius: var(--radius);
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.34) 0 8px, transparent 8px 16px),
+    var(--yellow);
+  box-shadow: 5px 5px 0 var(--line);
+}
+
+.kicker {
+  width: fit-content;
+  padding: 5px 8px;
+  border: 2px solid var(--line);
+  border-radius: 6px;
+  background: var(--cream);
+  font-size: 0.75rem;
+  font-weight: 900;
+}
+
+.title {
+  margin: 0;
+  font-size: 2rem;
+  line-height: 1.1;
+}
+
+.summary {
+  margin: 0;
+  color: #55474f;
+  font-weight: 800;
+  line-height: 1.55;
+}
+
+.budget {
+  display: grid;
+  gap: 4px;
+  padding: 12px;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(255, 250, 240, 0.82);
+}
+
+.budgetTitle {
+  font-size: 1rem;
+  font-weight: 950;
+}
+
+.budgetLabel {
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 900;
+}
+
+.budgetRange {
+  color: var(--coral-deep);
+  font-weight: 950;
+}
+
+.section {
+  display: grid;
+  gap: 10px;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.ingredientList {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.ingredientItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px;
+  border: 2px solid var(--line);
+  border-radius: 7px;
+  background: rgba(255, 255, 255, 0.5);
+  font-weight: 900;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.tag {
+  padding: 6px 8px;
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  background: var(--mint);
+  font-size: 0.8rem;
+  font-weight: 900;
+}
+
+.menuHint {
+  margin: 0;
+  padding: 10px 11px;
+  border: 2px solid var(--line);
+  border-radius: 7px;
+  background: var(--yellow);
+  box-shadow: 3px 3px 0 var(--line);
+  color: var(--foreground);
+  font-size: 0.9rem;
+  font-weight: 950;
+  line-height: 1.45;
+}
+
+.recommendations {
+  display: grid;
+  gap: 10px;
+}
+
+.recommendationNotice {
+  margin: -2px 0 10px;
+  color: var(--muted);
+  font-size: 0.84rem;
+  font-weight: 800;
+  line-height: 1.45;
+}
+
+.recommendation {
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(255, 250, 240, 0.86);
+  box-shadow: 3px 3px 0 var(--line);
+  color: var(--foreground);
+  text-decoration: none;
+}
+
+.clickableRecommendation {
+  cursor: pointer;
+  transition:
+    transform 120ms ease,
+    box-shadow 120ms ease;
+}
+
+.clickableRecommendation:hover {
+  box-shadow: 4px 4px 0 var(--line);
+  transform: translate(-1px, -1px);
+}
+
+.clickableRecommendation:focus-visible {
+  outline: 3px solid var(--coral);
+  outline-offset: 3px;
+}
+
+.thumbnailStrip {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr 1fr;
+  gap: 6px;
+  min-height: 78px;
+}
+
+.thumbnail {
+  width: 100%;
+  height: 78px;
+  object-fit: cover;
+  border: 2px solid var(--line);
+  border-radius: 7px;
+  background: var(--cream);
+  box-shadow: 2px 2px 0 var(--line);
+}
+
+.mapPreview {
+  position: relative;
+  overflow: hidden;
+  min-height: 78px;
+  border: 2px solid var(--line);
+  border-radius: 7px;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(255, 250, 240, 0.96) 0 5px, transparent 6px),
+    linear-gradient(90deg, rgba(47, 41, 51, 0.1) 0 2px, transparent 2px 28px),
+    linear-gradient(0deg, rgba(47, 41, 51, 0.08) 0 2px, transparent 2px 24px),
+    #d9f5ea;
+  box-shadow: 2px 2px 0 var(--line);
+}
+
+.mapRoads {
+  position: absolute;
+  inset: 10px;
+  background:
+    linear-gradient(32deg, transparent 0 42%, #fffaf0 42% 52%, transparent 52%),
+    linear-gradient(132deg, transparent 0 46%, #fffaf0 46% 56%, transparent 56%),
+    linear-gradient(90deg, transparent 0 36%, #ffe7a8 36% 46%, transparent 46%);
+  opacity: 0.95;
+}
+
+.mapCenter {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 2;
+  display: grid;
+  width: 22px;
+  height: 22px;
+  place-items: center;
+  border: 2px solid var(--line);
+  border-radius: 50%;
+  background: var(--cream);
+  box-shadow: 2px 2px 0 rgba(47, 41, 51, 0.18);
+  font-size: 0.62rem;
+  font-weight: 950;
+  transform: translate(-50%, -50%);
+}
+
+.mapRoute {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 1;
+  width: var(--route-length);
+  height: 4px;
+  border-radius: 999px;
+  background: var(--coral);
+  box-shadow: 0 0 0 1px rgba(47, 41, 51, 0.22);
+  transform: rotate(var(--route-angle));
+  transform-origin: left center;
+}
+
+.mapPin {
+  position: absolute;
+  top: var(--pin-y);
+  left: var(--pin-x);
+  z-index: 3;
+  width: 15px;
+  height: 15px;
+  border: 3px solid var(--line);
+  border-radius: 50% 50% 50% 0;
+  background: var(--coral);
+  box-shadow: 2px 2px 0 rgba(47, 41, 51, 0.22);
+  transform: translate(-50%, -70%) rotate(-45deg);
+}
+
+.mapPin::after {
+  position: absolute;
+  inset: 3px;
+  border-radius: 50%;
+  background: var(--cream);
+  content: "";
+}
+
+.mapInfo {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  left: 6px;
+  z-index: 4;
+  display: grid;
+  gap: 1px;
+  padding: 5px 6px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: rgba(255, 250, 240, 0.93);
+  box-shadow: 2px 2px 0 rgba(47, 41, 51, 0.16);
+  font-size: 0.62rem;
+  font-weight: 950;
+  line-height: 1.15;
+}
+
+.mapInfo span {
+  color: var(--muted);
+}
+
+.mapInfo strong {
+  font-size: 0.78rem;
+}
+
+.mapInfo em {
+  font-style: normal;
+  color: var(--coral-deep);
+}
+
+.recommendationTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.place {
+  margin: 0;
+  font-size: 0.98rem;
+}
+
+.menu {
+  margin: 5px 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 800;
+  line-height: 1.45;
+}
+
+.distance {
+  flex: 0 0 auto;
+  font-size: 0.78rem;
+  font-weight: 950;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.empty {
+  display: grid;
+  min-height: 70vh;
+  align-content: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.empty h1 {
+  margin: 0;
+}
+
+.empty p {
+  margin: 0;
+  color: var(--muted);
+  font-weight: 800;
+}
+
+@media (min-width: 480px) {
+  .actions {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .thumbnailStrip {
+    min-height: 92px;
+  }
+
+  .thumbnail {
+    height: 92px;
+  }
+
+  .mapPreview {
+    min-height: 92px;
+  }
+}

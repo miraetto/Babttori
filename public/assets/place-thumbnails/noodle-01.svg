@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Noodle shop thumbnail">
+  <rect width="320" height="200" fill="#cfe9ff"/>
+  <path fill="#f9b0a3" d="M0 130h320v70H0z"/>
+  <rect x="52" y="50" width="216" height="94" rx="18" fill="#fffaf0" stroke="#2f2933" stroke-width="7"/>
+  <path fill="#ffd16b" d="M84 82h152v38H84z"/>
+  <path fill="none" stroke="#2f2933" stroke-width="7" d="M92 88c18 18 34-18 52 0s34-18 52 0 34-18 52 0"/>
+  <path fill="none" stroke="#2f2933" stroke-width="6" d="M104 42v38m22-38v38"/>
+  <path fill="#2f2933" d="M80 144h160v9H80z"/>
+</svg>

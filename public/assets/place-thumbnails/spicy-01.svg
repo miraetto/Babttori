@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Spicy menu thumbnail">
+  <rect width="320" height="200" fill="#ffb4a8"/>
+  <path fill="#ffeaa7" d="M0 136h320v64H0z"/>
+  <rect x="42" y="54" width="236" height="96" rx="14" fill="#fffaf0" stroke="#2f2933" stroke-width="7"/>
+  <path fill="#f36f63" d="M70 84h180v38H70z"/>
+  <path fill="#2f2933" d="M86 96h18v14H86zm36 0h18v14h-18zm36 0h18v14h-18zm36 0h18v14h-18z"/>
+  <path fill="#98ddc8" d="M218 64h28v22h-28z"/>
+  <path fill="#2f2933" d="M76 150h168v9H76z"/>
+</svg>
