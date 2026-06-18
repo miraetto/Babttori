@@ -22,27 +22,27 @@ export const BUDGET_TIERS: BudgetTier[] = [
     title: "생존 점심",
     priceRange: "6,000~8,000원",
     minItems: 0,
-    maxItems: 2,
+    maxItems: 1,
   },
   {
     id: "normal",
     title: "평범한 승리",
     priceRange: "8,000~12,000원",
-    minItems: 3,
-    maxItems: 4,
+    minItems: 2,
+    maxItems: 3,
   },
   {
     id: "solid",
     title: "든든한 투자",
     priceRange: "12,000~17,000원",
-    minItems: 5,
-    maxItems: 6,
+    minItems: 4,
+    maxItems: 4,
   },
   {
     id: "royal",
     title: "오늘은 왕족 모드",
     priceRange: "17,000원 이상",
-    minItems: 7,
+    minItems: 5,
     maxItems: null,
   },
 ];
@@ -200,7 +200,15 @@ function getPersonality(
     };
   }
 
-  if (totalItems <= 4 || counts.coin > 0) {
+  if (counts.random > 0) {
+    return {
+      title: "랜덤 식권",
+      summary: recommendationCopy.randomSummary,
+      tags: ["행운", "가성비"],
+    };
+  }
+
+  if (totalItems <= 2 || counts.coin > 0) {
     return {
       title: "가성비 사냥꾼",
       summary: recommendationCopy.valueSummary,

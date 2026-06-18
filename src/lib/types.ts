@@ -8,6 +8,7 @@ export const ingredientTypes = [
   "dessert",
   "caffeine",
   "coin",
+  "random",
 ] as const;
 
 export type IngredientType = (typeof ingredientTypes)[number];

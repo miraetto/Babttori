@@ -12,6 +12,7 @@ const previewIngredients = [
   "veggie",
   "soup",
   "spicy",
+  "random",
 ] as const;
 
 export default function Home() {

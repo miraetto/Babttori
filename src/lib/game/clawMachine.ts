@@ -2,7 +2,7 @@ import { addIngredients, createEmptyCounts } from "@/lib/ingredients";
 import { gameFeedbackCopy } from "@/lib/copy";
 import type { IngredientCounts, IngredientType } from "@/lib/types";
 
-export const ATTEMPTS_LIMIT = 8;
+export const ATTEMPTS_LIMIT = 5;
 export const GAME_ATTEMPTS = ATTEMPTS_LIMIT;
 const CLAW_HOME_Y = 8;
 const CLAW_DROP_Y = 70;
@@ -64,9 +64,10 @@ const ITEM_TEMPLATES: Pick<PlayfieldItem, "id" | "ingredient">[] = [
   { id: "item-13", ingredient: "dessert" },
   { id: "item-14", ingredient: "caffeine" },
   { id: "item-15", ingredient: "coin" },
-  { id: "item-16", ingredient: "rice" },
+  { id: "item-16", ingredient: "random" },
   { id: "item-17", ingredient: "soup" },
   { id: "item-18", ingredient: "meat" },
+  { id: "item-19", ingredient: "random" },
 ];
 
 export function createInitialGameState(rng = createSeededRng()): ClawGameState {

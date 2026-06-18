@@ -14,3 +14,4 @@
 - `dessert.png`
 - `caffeine.png`
 - `coin.png`
+- `random.png`

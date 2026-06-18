@@ -34,12 +34,13 @@ npm run dev
 
 집게 판정은 `src/lib/game/clawMachine.ts`에서 처리합니다.
 
-- 한 판은 `ATTEMPTS_LIMIT` 기준으로 8번 시도합니다.
+- 한 판은 `ATTEMPTS_LIMIT` 기준으로 5번 시도합니다.
 - `getCatchDistance`가 집게 중심과 재료 중심 사이의 거리를 계산합니다.
 - `CATCH_WINDOW`로 모든 재료에 같은 판정 범위를 씁니다.
 - `resolveCatchAttempt`가 `BASE_CATCH_CHANCE`, `alignmentQuality`, 작은 랜덤 흔들림으로 잡기 확률을 계산합니다.
 - 게임 화면의 넓은 재료 프레임은 안내용이고, 실제 판정은 프레임 가운데 기준입니다.
 - 재료별 크기나 무게에 따른 난이도 차이는 현재 쓰지 않습니다.
+- 랜덤 재료는 독립 재료로 카운트되고, 결과 힌트에 `행운`, `가성비` 태그를 섞습니다.
 - 재료는 한 줄 레일 위를 왼쪽에서 오른쪽으로 움직이고, 오른쪽 끝을 지나면 왼쪽 대기줄로 돌아갑니다.
 - 처음 잡아도 `BASE_SLIP_CHANCE` 판정에 걸리면 미끄러져 실패합니다.
 - 바구니까지 들어온 재료만 최종으로 `caughtCounts`에 기록됩니다.

@@ -10,7 +10,7 @@ export const CORE_INGREDIENTS: IngredientType[] = [
   "spicy",
 ];
 
-export const BONUS_INGREDIENTS: IngredientType[] = ["dessert", "caffeine", "coin"];
+export const BONUS_INGREDIENTS: IngredientType[] = ["dessert", "caffeine", "coin", "random"];
 
 export const INGREDIENT_META: Record<
   IngredientType,
@@ -74,6 +74,12 @@ export const INGREDIENT_META: Record<
     assetKey: "coin",
     tags: ["가성비", "행운"],
     swatch: "#ffd66b",
+  },
+  random: {
+    label: "랜덤",
+    assetKey: "random",
+    tags: ["행운", "가성비"],
+    swatch: "#c9b6ff",
   },
 };
 

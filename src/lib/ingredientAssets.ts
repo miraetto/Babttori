@@ -45,4 +45,8 @@ export const INGREDIENT_ASSETS: Record<
     cssClass: "coin",
     futureAssetPath: "/assets/ingredients/coin.png",
   },
+  random: {
+    cssClass: "random",
+    futureAssetPath: "/assets/ingredients/random.png",
+  },
 };
